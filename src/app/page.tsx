@@ -45,7 +45,7 @@ export default function LandingPage() {
       logoText="PAWYARD"
       description="We handle the mess. You enjoy the yard."
       buttons={[
-        { text: "Book a Free Inspection", href: "#contact" },
+        { text: "Book a Free Inspection", href: "https://calendly.com/your-calendly-link" },
       ]}
       slides={[
         { imageSrc: "https://img.b2bpic.net/premium-photo/funny-dogs-posing-looking-around-joyful-pets-standing-with-opened-snout-green-forest_116317-14586.jpg?id=26682818", imageAlt: "Hero Image 1" },
@@ -70,9 +70,9 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       plans={[
-        { id: "poop-patrol", name: "Poop Patrol", price: "$33", features: ["Standard yard cleanup", "Every week", "Sealed waste disposal"], buttons: [{ text: "Select", href: "#contact" }] },
-        { id: "golden-scooper", name: "Golden Scooper", price: "$48", features: ["Thorough cleanup", "Bi-weekly cleaning", "Sealed waste disposal"], buttons: [{ text: "Select", href: "#contact" }] },
-        { id: "top-dog", name: "Top Dog", price: "$97", features: ["Complete yard cleanup", "Single visit", "Sanitized removal"], buttons: [{ text: "Select", href: "#contact" }] },
+        { id: "poop-patrol", name: "Poop Patrol", price: "$33", features: ["Standard yard cleanup", "Every week", "Sealed waste disposal"], buttons: [{ text: "Select", href: "https://calendly.com/your-calendly-link" }] },
+        { id: "golden-scooper", name: "Golden Scooper", price: "$48", features: ["Thorough cleanup", "Bi-weekly cleaning", "Sealed waste disposal"], buttons: [{ text: "Select", href: "https://calendly.com/your-calendly-link" }] },
+        { id: "top-dog", name: "Top Dog", price: "$97", features: ["Complete yard cleanup", "Single visit", "Sanitized removal"], buttons: [{ text: "Select", href: "https://calendly.com/your-calendly-link" }] },
       ]}
       title="Our Services"
       description="Tailored plans for your yard's needs."
@@ -131,7 +131,7 @@ export default function LandingPage() {
       background={{ variant: "gradient-bars" }}
       text="Your yard deserves to be a safe, clean space for your dogs to play. Email us at pawyard18@gmail.com or follow our mess-free journey on Instagram @pawyardmelb."
       buttons={[
-        { text: "Email Us", href: "mailto:pawyard18@gmail.com" },
+        { text: "Book Now", href: "https://calendly.com/your-calendly-link" },
         { text: "Instagram", href: "https://instagram.com/pawyardmelb" },
       ]}
     />

@@ -16,9 +16,6 @@ export default function LandingPage() {
   const navItems = [
     { name: "Home", href: "/" },
     { name: "About", href: "/#about" },
-    { name: "Weekly Removal", href: "/weekly-removal" },
-    { name: "Fortnightly Removal", href: "/fortnightly-removal" },
-    { name: "One-Time Cleanup", href: "/one-time-cleanup" },
     { name: "Contact", href: "/#contact" },
   ];
   return (
@@ -35,14 +32,14 @@ export default function LandingPage() {
           logoText="PAWYARD"
           description="We handle the mess. You enjoy the yard."
           buttons={[{ text: "Book a Free Inspection", href: "https://calendly.com/pawyard18/30min" }]}
-          slides={[{ imageSrc: "https://img.b2bpic.net/premium-photo/funny-dogs-posing-looking-around-joyful-pets-standing-with-opened-snout-green-forest_116317-14586.jpg?id=26682818", imageAlt: "Hero Image 1" }, { imageSrc: "http://img.b2bpic.net/free-photo/happy-pet-dogs-playing-grass_1359-219.jpg", imageAlt: "Hero Image 2" }]}
+          slides={[{ imageSrc: "https://img.b2bpic.net/premium-photo/funny-dogs-posing-looking-around-joyful-pets-standing-with-opened-snout-green-forest_116317-14586.jpg?id=26682818", imageAlt: "Hero Image 1" }, { imageSrc: "https://img.b2bpic.net/free-photo/happy-pet-dogs-playing-grass_1359-219.jpg", imageAlt: "Hero Image 2" }]}
         />
       </div>
 
       <div id="about" data-section="about" data-webild-component="InlineImageSplitTextAbout" data-webild-component-path="@/components/sections/about/InlineImageSplitTextAbout">
         <InlineImageSplitTextAbout
           useInvertedBackground={false}
-          heading={[{ type: "text", content: "At PawYard, we're passionate dog lovers on a mission to keep Melbourne yards clean, safe, and enjoyable for both pets and owners." }, { type: "image", src: "http://img.b2bpic.net/free-photo/young-happy-smiling-woman-orange-dress-having-fun-playing-running-with-dog-park-summer-style-cheerful-mood_285396-5203.jpg", alt: "About PawYard" }]}
+          heading={[{ type: "text", content: "At PawYard, we're passionate dog lovers on a mission to keep Melbourne yards clean, safe, and enjoyable for both pets and owners." }, { type: "image", src: "https://img.b2bpic.net/free-photo/young-happy-smiling-woman-orange-dress-having-fun-playing-running-with-dog-park-summer-style-cheerful-mood_285396-5203.jpg", alt: "About PawYard" }]}
         />
       </div>
 

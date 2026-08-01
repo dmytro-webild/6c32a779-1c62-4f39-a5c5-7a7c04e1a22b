@@ -33,7 +33,7 @@ export default function LandingPage() {
       navItems={[
         { name: "Home", id: "hero" },
         { name: "About", id: "about" },
-        { name: "Services", href: "/services" },
+        { name: "Services", id: "pricing" },
         { name: "Contact", id: "contact" },
       ]}
       brandName="PAWYARD"
@@ -70,9 +70,9 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       plans={[
-        { id: "poop-patrol", name: "Poop Patrol", price: "$33", features: ["Standard yard cleanup", "Every week", "Sealed waste disposal"], buttons: [{ text: "View Details", href: "/services/poop-patrol" }] },
-        { id: "golden-scooper", name: "Golden Scooper", price: "$48", features: ["Thorough cleanup", "Bi-weekly cleaning", "Sealed waste disposal"], buttons: [{ text: "View Details", href: "/services/golden-scooper" }] },
-        { id: "top-dog", name: "Top Dog", price: "$97", features: ["Complete yard cleanup", "Single visit", "Sanitized removal"], buttons: [{ text: "View Details", href: "/services/top-dog" }] },
+        { id: "poop-patrol", name: "Poop Patrol", price: "$33", features: ["Standard yard cleanup", "Every week", "Sealed waste disposal"], buttons: [{ text: "Select", href: "https://calendly.com/pawyard18/30min" }] },
+        { id: "golden-scooper", name: "Golden Scooper", price: "$48", features: ["Thorough cleanup", "Bi-weekly cleaning", "Sealed waste disposal"], buttons: [{ text: "Select", href: "https://calendly.com/pawyard18/30min" }] },
+        { id: "top-dog", name: "Top Dog", price: "$97", features: ["Complete yard cleanup", "Single visit", "Sanitized removal"], buttons: [{ text: "Select", href: "https://calendly.com/pawyard18/30min" }] },
       ]}
       title="Our Services"
       description="Tailored plans for your yard's needs."
@@ -140,7 +140,7 @@ export default function LandingPage() {
   <div id="footer" data-section="footer">
       <FooterSimple
       columns={[
-        { title: "PawYard", items: [{ label: "About Us", href: "#about" }, { label: "Services", href: "/services" }] },
+        { title: "PawYard", items: [{ label: "About Us", href: "#about" }, { label: "Services", href: "#pricing" }] },
         { title: "Contact", items: [{ label: "Email: pawyard18@gmail.com", href: "mailto:pawyard18@gmail.com" }, { label: "Instagram: @pawyardmelb", href: "https://instagram.com/pawyardmelb" }] },
       ]}
       bottomLeftText="© 2024 PawYard Melbourne"
